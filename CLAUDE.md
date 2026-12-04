@@ -13,10 +13,10 @@ Site de uma página (one-page) para profissional de saúde. Este projeto também
 ## Cliente
 - **Nome:** Amanda Agostini
 - **Profissão:** Fisioterapeuta Esportiva
-- **Foco:** CrossFit e esportes coletivos
-- **Posicionamento:** "Tratamento especializado para quem busca performance sem conviver com a dor."
-- **Diferencial:** ela também é atleta e compete no CrossFit.
-- **Tom de voz:** próximo, direto, linguagem de atleta (box, WOD, PR, treino), sem perder a autoridade técnica. Usar "você".
+- **Foco:** reabilitação e dor do dia a dia (maioria dos pacientes não é atleta), com atendimento também a CrossFit e esportes coletivos
+- **Posicionamento:** "Volte a se mover sem conviver com a dor." Fisioterapia e reabilitação para pessoas comuns e atletas.
+- **Diferencial:** ela também é atleta e compete no CrossFit (reforço de credibilidade, não o público único).
+- **Tom de voz:** próximo, direto e claro, sem jargão. Linguagem de atleta só pontual. Usar "você".
 
 ## Informações provisórias (TROCAR)
 Todos os pontos estão marcados com `TROCAR` no código. Rode `grep -n "TROCAR" index.html` para listar.
@@ -72,7 +72,7 @@ Tipografia (Google Fonts):
 Padrões visuais do modelo:
 - Menu em pílula flutuante, com o item da seção atual destacado.
 - Títulos grandes com uma parte em itálico serifado colorido.
-- Palavra gigante vazada ao fundo do hero ("PERFORMANCE").
+- Palavra gigante vazada ao fundo do hero ("MOVIMENTO").
 - Selos flutuantes ao redor da foto principal.
 - Faixa preta inclinada com especialidades rolando.
 - Cantos bem arredondados (22–32px), muito respiro entre seções.
