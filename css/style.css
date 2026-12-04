@@ -177,7 +177,7 @@ p { margin: 0 0 1em; }
   padding: 22px 0; transform: rotate(-1.2deg) scale(1.02);
   margin: 0 0 -10px;
 }
-.marquee__track { display: flex; gap: 34px; width: max-content; animation: marquee 38s linear infinite; }
+.marquee__track { display: flex; gap: 34px; padding-right: 34px; width: max-content; will-change: transform; animation: marquee 38s linear infinite; }
 .marquee span { font-size: clamp(22px, 2.6vw, 34px); font-weight: 600; letter-spacing: -0.02em; white-space: nowrap; }
 .marquee b { color: var(--accent); font-size: 20px; align-self: center; }
 
